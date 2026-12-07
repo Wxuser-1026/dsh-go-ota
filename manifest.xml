@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://github.com/Wxuser-1026/dsh-go-ota/releases/download/v1.4.1/DS-Go.ipa</string>
+					<string>https://github.com/Wxuser-1026/dsh-go-ota/releases/download/v1.7.0/DS-Go.ipa</string>
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -19,7 +19,7 @@
 				<key>bundle-identifier</key>
 				<string>com.AOCo.pjsZf1</string>
 				<key>bundle-version</key>
-				<string>1.4.1</string>
+				<string>1</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>
